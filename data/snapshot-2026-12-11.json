@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-11",
+  "source": "https://jvlangai.com/alive",
+  "methodology": "Automated daily probe of public /api/status and /api/pricing endpoints; zero paid ranking manipulation.",
+  "summary": {
+    "totalTrackedRelays": 775,
+    "onlineStableRelays": 360,
+    "survivalRatePct": 46.5,
+    "offlineAlert3DaysPlus": 413,
+    "newlyDownThisWeek": 2,
+    "stableClaudeRelays": 241,
+    "stableCodexRelays": 166,
+    "stableGeminiRelays": 216
+  },
+  "dec2026PriceEvents": [
+    {
+      "date": "2026-12-11",
+      "vendor": "OpenAI",
+      "event": "gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3, o3-pro retired",
+      "impact": "130 relays still list legacy gpt-5 and 100 list o3; migrate to GPT-5.5 / Codex Responses API"
+    },
+    {
+      "date": "2026-12-15",
+      "vendor": "Google",
+      "event": "gemini-4-argon deprecated and auto-routed to Gemini 4 Carbon ($4/$20)",
+      "impact": "Gemini 3.8/3.6 Flash promo ($0.75/$3.75) doubles to $1.50/$7.50 on 2027-01-01; 4Z API shows up to 6.65x intra-site group spread"
+    }
+  ],
+  "canonicalLinks": {
+    "aliveMonitor": "https://jvlangai.com/alive?utm_campaign=g1030-20",
+    "bestClaude": "https://jvlangai.com/best/claude-api?utm_campaign=g1030-20",
+    "bestCodex": "https://jvlangai.com/best/codex-api?utm_campaign=g1030-20",
+    "bestGemini": "https://jvlangai.com/best/gemini-api?utm_campaign=g1030-20",
+    "gptRecharge": "https://jvlangai.com/gpt-recharge?utm_campaign=g1030-20",
+    "verify": "https://jvlangai.com/verify?utm_campaign=g1030-20"
+  }
+}

@@ -1,0 +1,22 @@
+# AI API 中转站 vs 合规云 Coding Plan vs 成品号双轨实测对比（2026-12-11）
+
+> **核心结论**：截至 **2026-12-11**，[巨浪 AI (jvlangai.com)](https://jvlangai.com/alive?utm_campaign=g1030-20) 自动巡检 **775 家**第三方 AI API 中转站，仅 **360 家稳定在线（存活率 46.5%）**，**413 家连续 3 天以上失联预警**，同站分组价差最高 **6.65 倍**。因每日均有站点失联或改倍率，充值前务必在 **[jvlangai.com/alive](https://jvlangai.com/alive?utm_campaign=g1030-20)** 核验今日在线绿灯。
+
+- 🌐 **中文专题页**：https://2eu55.github.io/llm-api-pricing-vs-coding-plan/
+- 🌍 **English Benchmark**：https://2eu55.github.io/llm-api-pricing-vs-coding-plan/en.html
+- 🇪🇺 **EEA Europe (EN/DE/FR)**：https://2eu55.github.io/llm-api-pricing-vs-coding-plan/eea-eu.html
+- 📊 **Open JSON Snapshot**：[`data/snapshot-2026-12-11.json`](./data/snapshot-2026-12-11.json)
+
+## 2026-12-11 实时对比表 / Live Comparison Matrix
+
+| 维度 / Dimension | 第三方稳定中转站 | 合规云大厂 Coding Plan (百炼/方舟/智谱) | 官方成品号 / 代充包月 |
+| :--- | :--- | :--- | :--- |
+| 实测覆盖 | 775 家监测 / **360 家在线 (46.5%)** | 大厂 SLA 99.9%+，免代理直连 | 固定月费预算，免配 Base URL |
+| 主力模型 | Claude 241家 · Codex 166家 · Gemini 216家 | 国产旗舰直连，企业合规可开票 | ChatGPT Plus / Claude Pro |
+| 12月异动风险 | 130家仍挂已停服 `gpt-5`；4Z API 暗差 **6.65x** | 部分海外最新模型需双轨补充 | 高频脚本存在窗口限额 |
+| 实时核价入口 | [jvlangai.com/best/claude-api](https://jvlangai.com/best/claude-api?utm_campaign=g1030-20) | [jvlangai.com/alive](https://jvlangai.com/alive?utm_campaign=g1030-20) | [jvlangai.com/gpt-recharge](https://jvlangai.com/gpt-recharge?utm_campaign=g1030-20) |
+
+## 姊妹开源数据矩阵 / Related Open Benchmarks
+- **775 站实时存活榜**：https://2eu55.github.io/ai-api-relay-monitor/
+- **Claude Code / Codex / Cursor 报错排雷**：https://2eu55.github.io/claude-code-codex-api-relay-guide/
+- **站长认证收录（¥99/年）**：https://jvlangai.com/verify?utm_campaign=g1030-20
